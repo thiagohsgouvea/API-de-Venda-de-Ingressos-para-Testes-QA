@@ -22,7 +22,7 @@
     "reflect-metadata": "^0.1.13",
     "sqlite3": "^5.1.6",
     "swagger-ui-express": "^4.6.2",
-    "typeorm": "^0.3.15",
+    "typeorm": "^0.3.26",
     "yaml": "^2.2.2"
   },
   "devDependencies": {
